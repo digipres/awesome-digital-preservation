@@ -260,6 +260,10 @@ To improve our digital preservation tools, we need to be able to test them and e
 
 - [Corpora of seed files for oss-fuzz testing of libwpd](https://sourceforge.net/projects/libwpd/files/corpus/) - Covers various WordPerfect format versions.
 
+#### ZIP <!-- omit in toc -->
+
+- [ZIP Filename Portability Fixtures](https://kit.chcbz.net/collections/media/compare-sha256-delivery-manifests.html#zip-directory-case) - Four synthetic ZIPs for distinguishing full-path case aliases from parent-directory case aliases, with matched controls and expected findings by [Hugh Chen](https://github.com/chcbz).
+
 ### Building Corpora
 
 If the existing corpora aren't cutting it, perhaps you can contribute to the OPF Format Corpus hosted on GitHub. There's a [guide here on how to contribute (_archived version_)](https://web.archive.org/web/20221206180940/https://wiki.curatecamp.org/index.php/Collecting_format_ID_test_files) or you can [contact OPF](http://openpreservation.org/about/contact/) for help on how to get involved.
